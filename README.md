@@ -9,26 +9,19 @@
 
 
 <h3 align="left">About me:</h3>
-Software engineer experience in backend development
+Senior Software Engineer with 12+ years of experience building scalable, reliable, and high-performance systems.
 
-working fine with any programming language.
-most experience in PHP Native.
-I used to work with php & nodeJs .
-- experience with MVC frameworks (ex: Laravel )
-- working on maintain scalable , reliable and high available systems.
-- Long time working on refactoring legacy code
+Language-agnostic, with strong expertise in software architecture, system design, legacy modernization, and complex problem-solving.
 
-Business experience :
+Highly proficient in AI-powered development, leveraging advanced AI tools, AI agents, and automation to accelerate development and improve engineering productivity.
 
-- Demonstrable experience of translating a business model into technical requirements.
-- sales experience +4y
+I’m also a Programming & Artificial Intelligence Instructor for the Egyptian Baccalaureate program, passionate about simplifying complex concepts, mentoring developers, and shaping future engineers.
 
-When I’m not studying or working , I like to crave out time for :
+With sales experience, I bring a business-driven mindset to engineering, bridging the gap between technology and business goals.
 
-- Reading novels
-- Writing a short stories
-- Acting in theatre
-- Learning about new and random fields
+Beyond technology, I enjoy reading, writing short stories, and exploring new fields.
+
+Always learning. Always building. Always evolving.
 
 <h3 align="left">Get connected :</h3>
 <p align="left">
